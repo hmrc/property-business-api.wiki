@@ -1,3 +1,3 @@
 Welcome to the Property Business API!
 
-changelog
+[Changelog](https://github.com/hmrc/property-business-api/wiki/Changelog)
