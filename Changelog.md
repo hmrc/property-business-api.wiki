@@ -1,4 +1,4 @@
-### 07th June 2021
+## 7th June 2021
 
 :book: Documentation available in Sandbox for endpoints: v1.0 Documentation
 
@@ -10,4 +10,4 @@
     List Foreign Property Income & Expenses Period Summaries
     Retrieve a Foreign Property Income & Expenditure Period Summary
 
-Dependencies Updated (PLAY 28, SBT 1.5.0) 🛠️
+🔧 Dependency updates & Play 28 migration - No functional changes.
